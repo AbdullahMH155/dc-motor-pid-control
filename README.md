@@ -27,11 +27,17 @@ Course project for EE 331, Principles of Automatic Control, King Abdulaziz Unive
 
 The motor has two equations, one mechanical and one electrical:
 
-$$J\frac{d\omega}{dt} + b\,\omega = K\,i - T_{load} \qquad\qquad L\frac{di}{dt} + R\,i + K\,\omega = V$$
+```math
+J\frac{d\omega}{dt} + b\omega = Ki - T_{load}
+\qquad\qquad
+L\frac{di}{dt} + Ri + K\omega = V
+```
 
 Together they give the transfer function from voltage to speed:
 
-$$P(s) = \frac{K}{(Js+b)(Ls+R)+K^2}$$
+```math
+P(s) = \frac{K}{(Js+b)(Ls+R)+K^2}
+```
 
 | Value | | Source |
 |---|---|---|
